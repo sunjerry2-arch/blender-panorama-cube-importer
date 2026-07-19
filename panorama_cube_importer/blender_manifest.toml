@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+id = "panorama_cube_importer"
+version = "1.2.5"
+name = "Panorama Cube Importer"
+tagline = "一键创建六面全景盒 One-click panorama cube importer"
+maintainer = "Local Tools"
+type = "add-on"
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read the six panorama images selected by the user"
+
+[build]
+paths = ["__init__.py", "core.py", "README.md"]
